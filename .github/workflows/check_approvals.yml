@@ -6,6 +6,12 @@ on:
   pull_request_review:
     types: [submitted]
 
+
+# The organisation default token is read-only.
+# These are the scopes this workflow actually uses.
+permissions:
+  contents: read
+  pull-requests: write
 jobs:
   check_owners:
     name: Check OWNERS approval

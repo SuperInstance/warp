@@ -15,6 +15,13 @@ on:
   pull_request:
     types: [closed]
 
+
+# The organisation default token is read-only.
+# These are the scopes this workflow actually uses.
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
 jobs:
   close-fix-prs:
     runs-on: ubuntu-latest
