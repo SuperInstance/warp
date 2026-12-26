@@ -61,6 +61,12 @@ env:
   CARGO_TERM_COLOR: always
   CONFIG_FILE: ".github/workflows/release_configurations.json"
 
+
+# The organisation default token is read-only.
+# These are the scopes this workflow actually uses.
+permissions:
+  contents: write
+  id-token: write
 jobs:
   # Perform all once-per-release steps.  Dependent jobs will build release
   # assets and upload them as appropriate.
